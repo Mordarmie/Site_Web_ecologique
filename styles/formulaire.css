@@ -1,0 +1,120 @@
+/* BASE */
+body {
+  margin: 0;
+  font-family: "Montserrat", "Poppins", sans-serif;
+  background-color: #f4f6f4;
+}
+
+/* TITRE */
+.titre {
+  text-align: center;
+  color: #31aa46;
+  font-size: 42px;
+  margin: 40px 0;
+}
+
+.boubou > input {
+  margin-right: -20px;
+}
+/* SECTIONS */
+section {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* FIELDSET */
+fieldset {
+  border-radius: 20px;
+  padding: 25px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* LEGEND */
+legend {
+  padding: 0 15px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #31aa46;
+}
+
+/* LABELS */
+label {
+  font-weight: 500;
+  display: inline-block;
+  margin-top: 10px;
+  margin-right: auto;
+}
+
+/* INPUT TEXT & PASSWORD */
+input[type="text"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* RADIO & CHECKBOX */
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+/* BLOCS RADIO */
+fieldset div {
+  margin-top: 10px;
+}
+
+/* TEXTAREA */
+textarea {
+  resize: none;
+}
+
+/* SELECT */
+select {
+  background-color: #ffffff;
+}
+
+/* FOOTER */
+.footer {
+  background: #618f6b;
+  color: #ffffff;
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 60px;
+}
+
+.footer img {
+  display: block;
+  margin: 0 auto 10px;
+}
+
+/* FOOTER COLONNES */
+.footer .cols {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}

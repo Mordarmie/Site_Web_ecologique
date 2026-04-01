@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  font-family: "Poppins", "Montserrat", sans-serif;
+  background: #f4f6f4;
+  color: #1c5b28;
+}
+
+.page {
+  max-width: 1100px;
+  margin: auto;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.logo {
+  width: 90px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 48px;
+  color: #31aa46;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 50px;
+}
+
+/* GRILLE PRODUITS */
+.produits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* CARTE PRODUIT */
+.produit {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  position: relative;
+}
+
+.produit img {
+  width: 100%;
+  max-height: 160px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.produit h3 {
+  margin: 10px 0;
+}
+
+.produit p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.produit strong {
+  font-size: 20px;
+  color: #000000;
+}
+
+/* BADGE ANIMAL */
+.badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: #618f6b;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+/* BOUTON */
+.produit button {
+  margin-top: 15px;
+  background: #31aa46;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.produit button:hover {
+  background: #1c5b28;
+}
+
+.composition {
+  font-size: 14px;
+  text-align: left;
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+.footer {
+  background: #618f6b;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.footer img {
+  display: block; /* Permet de centrer */
+  margin: 0 auto 5px; /* Centrer + ajouter de l'espace en bas */
+}
+
+/* Pour les colonnes (Navigation et Contact) */
+.cols {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Liste sans les points */
+.footer ul {
+  list-style: none; /* Supprimer les points */
+  padding: 0;
+  margin: 6px 0;
+}
+
+/* Liens du footer */
+.footer a {
+  color: #fff; /* Liens en blanc */
+  text-decoration: none; /* Enlever le soulignement */
+}
+
+/* Effet au survol des liens */
+.footer a:hover {
+  text-decoration: underline; /* Ajoute le soulignement */
+}

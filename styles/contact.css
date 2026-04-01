@@ -1,0 +1,178 @@
+* {
+  font-family: "Montserrat"; /*police d'écriture du site*/
+}
+
+body {
+  margin: 0 auto;
+}
+
+header.header {
+  display: flex;
+  align-items: center;
+  font-size: 23px;
+}
+
+section.top-page .Logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  cursor: pointer;
+  width: 350px;
+}
+
+section.top-page .nav {
+  position: absolute;
+  display: flex;
+  top: 20px;
+  left: 300px;
+  gap: 40px;
+  color: #1c5b28;
+  font-style: Montserrat;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+}
+
+section.top-page .logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  cursor: pointer;
+  width: 350px;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat";
+  background-color: #f5f7f5;
+  color: #1c5b28;
+}
+
+.page {
+  max-width: 900px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #1c5b28;
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+.contact-form {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  max-width: 500px;
+  margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 2px solid #618f6b;
+  font-size: 16px;
+}
+
+.contact-form button {
+  background-color: #31aa46;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #1c5b28;
+}
+
+.team {
+  display: flex;
+  .member img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+  }
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.footer {
+  background: #618f6b;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.footer img {
+  display: block; /* Permet de centrer */
+  margin: 0 auto 5px; /* Centrer + ajouter de l'espace en bas */
+}
+
+/* Pour les colonnes (Navigation et Contact) */
+.cols {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Liste sans les points */
+.footer ul {
+  list-style: none; /* Supprimer les points */
+  padding: 0;
+  margin: 6px 0;
+}
+
+/* Liens du footer */
+.footer a {
+  color: #fff; /* Liens en blanc */
+  text-decoration: none; /* Enlever le soulignement */
+}
+
+/* Effet au survol des liens */
+.footer a:hover {
+  text-decoration: underline; /* Ajoute le soulignement */
+}
+
+.member {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  width: 250px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.member img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.member span {
+  color: #618f6b;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.footer-text {
+  margin-top: 50px;
+  font-style: italic;
+}

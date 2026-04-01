@@ -1,0 +1,428 @@
+
+* {
+    font-family: 'Montserrat'; /*police d'écriture du site*/
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url(../font/Montserrat-ExtraLight.otf) format("opentype");
+}
+
+@font-face {
+    font-family: "MontserratB";
+    src: url(../font/Montserrat-Bold.otf) format("opentype");
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* tête de page */
+
+header.header {
+    display: flex;
+    align-items: center;
+    font-size: 20px;
+    gap: 35px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    position: sticky;
+    padding: 15px 30px;
+    z-index: 1000;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: rgba(0, 0, 0, 0.9);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+header.header .Logo {
+    position: relative;
+    margin: 0;
+    cursor: pointer;
+}
+
+header.header img {
+    width: 150px;
+}
+
+/* Barre de recherche dans le header */
+.search-bar-header {
+    display: flex;
+    gap: 10px;
+    margin-left: auto;
+}
+
+.search-bar-header input {
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: 'Montserrat';
+    width: 250px;
+}
+
+.search-bar-header input::placeholder {
+    color: #999;
+}
+
+.search-bar-header button {
+    padding: 8px 20px;
+    background-color: #31aa46;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: 'Montserrat';
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar-header button:hover {
+    background-color: #1c5b28;
+}
+section.top-page {
+    background: url("../images/groschien.jpg");
+    background-size: cover;
+    height: 80vh;
+    padding: 200px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.top-page::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 80vh;
+    z-index: 1;
+}
+
+.top-page .header .Logo {
+    position: relative;
+    z-index: 2;
+    margin-top: 5px;
+}
+
+/* page de bienvenue (landing page) */
+
+.landing-page {
+    padding: 20px 50px;
+}
+
+.big-title {
+    color: white;
+    font-size: 60px;
+    font-weight: 100;
+    margin-bottom: 40px;
+}
+
+/* Barre de recherche */
+.search-bar {
+    display: flex;
+    gap: 10px;
+    max-width: 500px;
+}
+
+.search-bar input {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: 'Montserrat';
+}
+
+.search-bar input::placeholder {
+    color: #999;
+}
+
+.search-bar button {
+    padding: 12px 30px;
+    background-color: #31aa46;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: 'Montserrat';
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.search-bar button:hover {
+    background-color: #1c5b28;
+}
+
+/* menu de navigation */
+
+nav.nav {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 600px;
+    margin-left: 0;
+}
+
+nav.nav > li {
+    color: white;
+    cursor: pointer;
+    position: relative;
+}
+
+nav.nav > li a {
+    text-decoration: none;
+    color: white;
+    text-shadow: #000000 0 0 10px;
+}
+
+nav.nav > li::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: white;
+    transition: width 0.3s ease;
+}
+
+nav.nav > li:hover::after {
+    width: 100%;
+}
+
+/* Menu déroulant (Dropdown) */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-toggle {
+    cursor: pointer;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.95);
+    list-style: none;
+    padding: 10px 0;
+    margin: 10px 0 0 0;
+    border-radius: 5px;
+    min-width: 200px;
+    z-index: 1001;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    pointer-events: auto;
+}
+
+.dropdown-menu li {
+    padding: 0;
+    pointer-events: auto;
+}
+
+.dropdown-menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    transition: background-color 0.3s ease;
+    pointer-events: auto;
+}
+
+.dropdown-menu a:hover {
+    background-color: rgba(49, 170, 70, 0.6);
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* Zone invisible pour garder le menu visible */
+.dropdown::before {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: 10px;
+    z-index: 1001;
+}
+
+/* Désactiver l'underline du dropdown */
+.dropdown::after {
+    display: none;
+}
+
+.dropdown-menu a {
+    pointer-events: auto;
+}
+
+/* Ne pas appliquer l'underline hover au dropdown principal */
+.dropdown:hover::after {
+    width: 0 !important;
+}
+
+/*
+.ap {
+    background: none;
+    box-shadow: none; C'est pour les boutons totu en haut mais on le fera pour la vrai SAE la j'ai un peu la flemme
+    text
+}
+    */
+
+/* Les animaux */
+
+/* Centrer la grille des animaux */
+.animaux {
+  padding: 20px 0;
+}
+
+/* limiter la largeur max */
+.animaux-largeur {
+  width: 800px;
+  margin: 0 auto;
+}
+
+/* Grille (Image + Texte) */
+.grid-animaux {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+/* Chaque item a la meme taille */
+.grid-animaux .item {
+  width: 150px;
+  text-align: center;
+}
+
+/* Chaque image a la meme taille */
+.grid-animaux .item img {
+  width: 100%;
+  height: 150px;
+}
+
+/* Texte sous l'image */
+.grid-animaux .item p {
+  margin: 8px 0 0;
+  color: #000000;
+  font-size: 14px;
+  border: 1px solid;
+}
+
+/* Nos produits */
+
+.section-title {
+    font-size: 50px;
+    font-weight: 100;
+    position: relative;
+    font-family: "MontserratB";
+    color: white;
+}
+
+.nos-produits{
+    min-height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #618f6b;
+}
+
+.nos-produits > div{
+    display: flex;
+    width: 100%;
+    text-align: center;
+}
+
+.nos-diff-produits {
+    width: 15px;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    background-color: #31aa46;
+    line-height: 2; /* espacement entre les lignes */
+    align-items: center;
+}
+
+.jouets {
+    width: 15px;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    background-color: #1c5b28;
+    line-height: 2; /* espacement entre les lignes */
+    align-items: center;
+}
+
+.footer {
+  background: #000000;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+/* Logo dans le footer */
+.footer img { 
+    display: block; /* Permet de centrer */
+    margin: 0 auto 5px; /* Centrer + ajouter de l'espace en bas */
+}
+
+/* Pour les colonnes (Navigation et Contact) */
+.cols {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Liste sans les points */
+.footer ul { 
+    list-style: none; /* Supprimer les points */
+    padding: 0; 
+    margin: 6px 0; 
+}
+
+/* Liens du footer */
+.footer a { 
+    color: #fff; /* Liens en blanc */
+    text-decoration: none; /* Enlever le soulignement */
+}
+
+.footer .logo-footer {
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+    width: 45px;
+    height: auto;
+    margin-top: 0;
+    margin-bottom: auto;
+    align-items: center;
+}
+/* Effet au survol des liens */
+.footer a:hover { 
+    text-decoration: underline; /* Ajoute le soulignement */
+}
+
+/* Styles pour les icônes des réseaux sociaux */
+.footer .reseaux {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer .reseau-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.footer .reseau-item img {
+    width: 16px;
+    height: 16px;
+}

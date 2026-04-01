@@ -1,0 +1,216 @@
+
+* {
+    font-family: 'Montserrat'; /*police d'écriture du site*/
+}
+
+@font-face {
+    font-family: "Montserrat";
+    src: url(../font/Montserrat-ExtraLight.otf) format("opentype");
+}
+
+@font-face {
+    font-family: "MontserratB";
+    src: url(../font/Montserrat-Bold.otf) format("opentype");
+}
+
+body {
+    margin: 0 auto; /*enlève la marge entre le bord du site et le contenu du site pour le body*/
+}
+
+/* tête de page */
+
+header.header {
+    display: flex;
+    align-items: center;
+    font-size: 23px;
+}
+
+header.header img {
+    width: 150px;
+}
+
+section.top-page {
+    background-color: #1c5b28;
+    /*background: url("../../../../../../Téléchargements/008020.png"); 
+    background-size: cover; */
+    height: 15vh;
+    padding: 25px;
+}
+img.soc {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 30%;
+
+}
+
+div.texteSoc {
+    color: black;
+    text-align: center;
+    margin-left: 50px;
+    margin-right: 50px;
+    font-size: 30px;
+}
+
+/* page de bienvenue (landing page) */
+
+.landing-page {
+    padding: 20px 50px;
+}
+
+.big-title {
+    color: black;
+    font-size: 60px;
+    font-weight: 100;
+    align-items: left;
+    left: 20px;
+    text-decoration: underline 2px;
+}
+
+/* menu de navigation */
+
+nav.nav {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 600px;
+    margin-left: 25px;
+}
+nav.nav > li {
+    color: white;
+    border: 1px solid;
+    border-color: white;
+    border-radius: 5px;
+    
+}
+
+/*
+.ap {
+    background: none;
+    box-shadow: none; C'est pour les boutons totu en haut mais on lse fera pour la vrai SAE la j'ai un peu la flemme
+    text
+}
+    */
+
+/* Les animaux */
+
+/* Centrer la grille des animaux */
+.animaux {
+  padding: 20px 0;
+}
+
+/* limiter la largeur max */
+.animaux-largeur {
+  width: 800px;
+  margin: 0 auto;
+}
+
+/* Grille (Image + Texte) */
+.grid-animaux {
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+}
+
+/* Chaque item a la meme taille */
+.grid-animaux .item {
+  width: 150px;
+  text-align: center;
+}
+
+/* Chaque image a la meme taille */
+.grid-animaux .item img {
+  width: 100%;
+  height: 150px;
+}
+
+/* Texte sous l'image */
+.grid-animaux .item p {
+  margin: 8px 0 0;
+  color: #000000;
+  font-size: 14px;
+  border: 1px solid;
+}
+
+/* Nos produits */
+
+.section-title {
+    font-size: 50px;
+    font-weight: 100;
+    position: relative;
+    font-family: "MontserratB";
+    color: white;
+}
+
+.nos-produits{
+    min-height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #618f6b;
+}
+
+.nos-produits > div{
+    display: flex;
+    width: 100%;
+    text-align: center;
+}
+
+.nos-diff-produits {
+    width: 15px;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    background-color: #31aa46;
+    line-height: 2; /* espacement entre les lignes */
+    align-items: center;
+}
+
+.jouets {
+    width: 15px;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    background-color: #1c5b28;
+    line-height: 2; /* espacement entre les lignes */
+    align-items: center;
+}
+
+.footer {
+  background: #618f6b;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-family: 'Montserrat', Arial, sans-serif;
+}
+
+/* Logo dans le footer */
+.footer img { 
+    display: block; /* Permet de centrer */
+    margin: 0 auto 5px; /* Centrer + ajouter de l'espace en bas */
+}
+
+/* Pour les colonnes (Navigation et Contact) */
+.cols {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+/* Liste sans les points */
+.footer ul { 
+    list-style: none; /* Supprimer les points */
+    padding: 0; 
+    margin: 6px 0; 
+}
+
+/* Liens du footer */
+.footer a { 
+    color: #fff; /* Liens en blanc */
+    text-decoration: none; /* Enlever le soulignement */
+}
+
+/* Effet au survol des liens */
+.footer a:hover { 
+    text-decoration: underline; /* Ajoute le soulignement */
+}
