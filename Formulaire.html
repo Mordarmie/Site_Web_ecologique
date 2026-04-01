@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BioPets - Pour le bien de vos animaux</title>
+    <link rel="stylesheet" href="styles/formulaire.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.google.com/specimen/Montserrat"
+    />
+  </head>
+  <body>
+    <h1 class="titre">Formulaire BioPets</h1>
+    <section>
+      <fieldset class="boubou">
+        <legend>Votre identité</legend>
+        <label for="nom">entrez votre nom : </label>
+        <input id="nom" type="text" name="nom" required /> <br />
+        <label for="prenom">entrez votre prénom : </label>
+        <input id="prenom" type="text" name="prenom" required /> <br />
+        <label for="pwd">mot de passe : </label>
+        <input type="password" id="pwd" value="" />
+      </fieldset>
+    </section>
+    <section>
+      <fieldset>
+        <legend>Pourquoi êtes vous ici ?</legend>
+        <div>
+          <input type="radio" id="huey" name="drone" value="huey" checked />
+          <label for="huey">Chercher des jouets pour mon animal</label>
+        </div>
+
+        <div>
+          <input type="radio" id="dewey" name="drone" value="dewey" />
+          <label for="dewey">Trouver des croquettes pour mon animal</label>
+        </div>
+
+        <div>
+          <input type="radio" id="louie" name="drone" value="louie" />
+          <label for="louie"
+            >Acheter des produits bio et bon pour l'environement</label
+          >
+        </div>
+      </fieldset>
+    </section>
+    <section>
+      <fieldset>
+        <legend>
+          Vous comptez acheter des articles pour quel type d'animal ?
+        </legend>
+        <label for="fm">chien</label>
+        <input id="fm" type="checkbox" name="fm" required /> <br />
+        <label for="sn">chat</label>
+        <input id="sn" type="checkbox" name="sn" required /> <br />
+        <label for="tp">rongeur</label>
+        <input id="tp" type="checkbox" name="tp" required /> <br />
+        <label for="tap">poisson</label>
+        <input id="tap" type="checkbox" name="tap" required /> <br />
+      </fieldset>
+    </section>
+    <section>
+      <fieldset>
+        <label for="pet-select"
+          >Comment trouvez vous les prix de nos produits ?</label
+        >
+        <select name="pets" id="pet-select">
+          <option value="">Choisissez une option</option>
+          <option value="chien">assez bas</option>
+          <option value="chat">parfait</option>
+          <option value="rongeur">un peu haut</option>
+          <option value="poisson">trop élevé</option>
+        </select>
+      </fieldset>
+    </section>
+    <section>
+      <fieldset>
+        <label for="story">Informations supplémentaires :</label> <br />
+        <textarea id="story" name="story" rows="5" cols="33"> </textarea>
+      </fieldset>
+    </section>
+  </body>
+  <footer class="footer">
+    <img src="images/logo.png" alt="Logo BioPets" width="70" />
+    <p>BioPets — Pour le bien de vos animaux</p>
+
+    <div class="cols">
+      <div>
+        <strong>Navigation</strong>
+        <ul>
+          <li><a href="#">À propos</a></li>
+          <li><a href="#">Nos produits</a></li>
+          <li><a href="#">Les animaux</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <strong>Contact</strong>
+        <p>
+          <a href="mailto:contact@biopets.example">contact@biopets.example</a
+          ><br />+33 1 23 45 67 89
+        </p>
+      </div>
+    </div>
+  </footer>
+</html>
